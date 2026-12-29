@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 108 108">
+  <rect width="108" height="108" fill="#000000"/>
+  <!-- vidlička -->
+  <path fill="#FFFFFF" transform="translate(45.6,54) scale(0.98) translate(-28,-54)" d="M23.5,36 h2 v8 h1.5 v-8 h2 v8 h1.5 v-8 h2 v11 l-3,3 v22 h-3 v-22 l-3,-3 Z"/>
+  <!-- nůž -->
+  <path fill="#FFFFFF" transform="translate(62.4,54) scale(0.98) translate(-81,-54)" d="M80,36 Q86,44 84,56 L81.5,56 L81.5,72 L78.5,72 L78.5,36 Z"/>
+</svg>

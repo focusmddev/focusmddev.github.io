@@ -1,0 +1,10 @@
+:root{--bg:#fff;--fg:#111;--muted:#5f5f5f;--line:#ddd}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#fff;--muted:#a5a5a5;--line:#333}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 20px 72px}
+h1{font-size:36px;line-height:1.2;margin:0 0 8px}h1 sup{font-size:.5em}
+h2{font-size:22px;margin:40px 0 8px}h3{font-size:18px;margin:24px 0 4px}
+a{color:inherit}.muted{color:var(--muted)}
+.icon{width:88px;height:88px;border-radius:20px;display:block;margin-bottom:24px;border:1px solid var(--line)}
+hr{border:0;border-top:1px solid var(--line);margin:56px 0}
